@@ -1,0 +1,8 @@
+# Build artifacts (includes FetchContent deps like Catch2)
+/build/
+
+# CMake/clangd helpers (usually generated)
+/compile_commands.json
+
+# Editor settings
+/.vscode/
